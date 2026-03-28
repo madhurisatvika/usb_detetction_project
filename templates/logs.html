@@ -1,0 +1,67 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>USB Logs</title>
+
+    <style>
+        body {
+            background: #0d1117;
+            color: white;
+            font-family: 'Segoe UI';
+            padding: 30px;
+        }
+
+        .card {
+            background: #161b22;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,255,255,0.2);
+        }
+
+        pre {
+            white-space: pre-wrap;
+            word-wrap: break-word;
+        }
+
+        a {
+            color: #00f2fe;
+        }
+    </style>
+</head>
+
+<body>
+
+<a href="/dashboard">← Back to Dashboard</a>
+
+<div class="card">
+    <h2>USB Activity Logs</h2>
+
+    <pre>
+{% for log in logs %}
+{{ log }}
+{% endfor %}
+    </pre>
+
+</div>
+
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html>
+<head><title>Logs</title></head>
+<body style="background:#0d1117;color:white;padding:20px;">
+
+<a href="/dashboard">← Back</a>
+
+<h2>Logs</h2>
+
+<pre>
+{% for log in logs %}
+{{ log }}
+{% endfor %}
+</pre>
+
+</body>
+</html>

@@ -1,0 +1,2 @@
+[2026-03-28 10:30:00] Device: Test USB | ID: USB\VID_1234&PID_5678\TESTDEVICE123 | Authorized Inserted
+[2026-03-28 10:35:00] Device: Hacker USB | ID: USB\VID_9999&PID_0000\HACKER | Unauthorized Inserted
